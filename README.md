@@ -1,0 +1,2 @@
+This is a trained model in reinforcement learning that an agent trying to find its way to the goal and obviously there are some obstacle infront of that agent so the job of this agent is to despite of avoiding the obstalces it should reach to the goal.
+We use q-learning algorithm for this model cause its very suitable for this discrete actions and this environment is prebuild of the gymnasium library of python prgramming language.
